@@ -28,12 +28,7 @@ document.getElementById('enquiry-form').addEventListener('submit', e => {
     'Name: ' + data.get('name') + '\\nEmail: ' + data.get('email') +
     '\\nInterested in: ' + data.get('interest') + '\\n\\n' + data.get('message')
   );
-  // Add the verified Essex Moto business email address here before publishing.
-  const businessEmail = '';
-  if (!businessEmail) {
-    alert('The enquiry form is ready, but Essex Moto needs to add its business email address before enquiries can be sent.');
-    return;
-  }
+  const businessEmail = 'contact@essex-moto.co.uk';
   window.location.href = `mailto:${businessEmail}?subject=${subject}&body=${body}`;
 });
 document.getElementById('year').textContent = new Date().getFullYear();
